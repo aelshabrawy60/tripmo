@@ -23,7 +23,7 @@ function VerifiedBadge({ size = 'md', className = '' }) {
         onMouseEnter={() => setShowTooltip(true)}
         onMouseLeave={() => setShowTooltip(false)}
         onClick={() => setShowTooltip(!showTooltip)}
-        aria-label="Verified by Rehla"
+        aria-label="Verified by rehlanow"
       >
         <path 
           fillRule="evenodd" 
@@ -36,7 +36,7 @@ function VerifiedBadge({ size = 'md', className = '' }) {
       {showTooltip && (
         <div className="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 px-3 py-2 bg-gray-900 text-white text-sm rounded-lg whitespace-nowrap z-10 shadow-lg">
           <div className="relative">
-            Verified by Rehla Now
+            Verified by rehlanow
             {/* Tooltip Arrow */}
             <div className="absolute top-full left-1/2 transform -translate-x-1/2 border-4 border-transparent border-t-gray-900"></div>
           </div>

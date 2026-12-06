@@ -1,6 +1,6 @@
 {
-  "name": "Rehla Now",
-  "short_name": "Rehla Now",
+  "name": "rehlanow",
+  "short_name": "rehlanow",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",

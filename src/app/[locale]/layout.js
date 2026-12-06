@@ -27,44 +27,44 @@ export async function generateMetadata({ params }) {
   
   if (locale === 'en') {
     return {
-      title: "Rehla Now | Book Your Next Adventure",
+      title: "rehlanow | Book Your Next Adventure",
       lang: "en",
-      description: "Discover the best trips and tours in Egypt, book your journey easily, and embark on an unforgettable adventure with Rehla Now.",
-      keywords: ["trips", "bookings", "tourism", "travel", "adventures", "Egypt trips", "Sharm El Sheikh trips", "Rehla Now", "exploration", "travel deals", "trip booking"],
+      description: "Discover the best trips and tours in Egypt, book your journey easily, and embark on an unforgettable adventure with rehlanow.",
+      keywords: ["trips", "bookings", "tourism", "travel", "adventures", "Egypt trips", "Sharm El Sheikh trips", "rehlanow", "exploration", "travel deals", "trip booking"],
       openGraph: {
         title: "Trips - Explore, Book and Enjoy the Best Deals",
-        description: "Discover the best trips and tours in Egypt, book your journey easily, and embark on an unforgettable adventure with Rehla Now.",
+        description: "Discover the best trips and tours in Egypt, book your journey easily, and embark on an unforgettable adventure with rehlanow.",
         url: "https://rehlanow.com/en",
-        siteName: "Rehla Now",
+        siteName: "rehlanow",
         type: "website",
         locale: "en_US",
       },
       twitter: {
         card: "summary_large_image",
         title: "Trips - Explore, Book and Enjoy the Best Deals",
-        description: "Discover the best trips in Egypt with Rehla Now.",
+        description: "Discover the best trips in Egypt with rehlanow.",
         images: ["https://rehlanow.com/og-image.jpg"],
       },
     };
   } else {
     // Arabic metadata (default)
     return {
-      title: "Rehla Now | رحلة ناو | احجز رحلتك القادمة",
+      title: "rehlanow | احجز رحلتك القادمة",
       lang: "ar",
-      description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع Rehla Now. عروض رائعة، وجهات مميزة، وتجربة سفر لا مثيل لها.",
-      keywords: ["رحلات", "حجوزات", "سياحة", "سفر", "مغامرات", "رحلات مصر", "رحلات شرم الشيخ", "Rehla Now", "رحلة ناو", "استكشاف", "عروض سفر", "حجز رحلات"],
+      description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع rehlanow. عروض رائعة، وجهات مميزة، وتجربة سفر لا مثيل لها.",
+      keywords: ["رحلات", "حجوزات", "سياحة", "سفر", "مغامرات", "رحلات مصر", "رحلات شرم الشيخ", "rehlanow", "رحلة ناو", "استكشاف", "عروض سفر", "حجز رحلات"],
       openGraph: {
         title: "رحلات - استكشف، احجز واستمتع بأفضل العروض",
-        description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع Rehla Now.",
+        description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع rehlanow.",
         url: "https://rehlanow.com/ar",
-        siteName: "Rehla Now",
+        siteName: "rehlanow",
         type: "website",
         locale: "ar_EG",
       },
       twitter: {
         card: "summary_large_image",
         title: "رحلات - استكشف، احجز واستمتع بأفضل العروض",
-        description: "اكتشف أفضل الرحلات في مصر مع Rehla Now.",
+        description: "اكتشف أفضل الرحلات في مصر مع rehlanow.",
         images: ["https://rehlanow.com/og-image.jpg"],
       },
     };

@@ -128,7 +128,7 @@ function HostHero({ signinUrl, onGoogleSignIn, isGoogleSignInLoading }) {
               <FloatingElement delay={200}>
                 {/* MODIFICATION: Inclusive sub-headline for all service types */}
                 <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0">
-                  سواء كنت تقدم جولات سياحية أو أنشطة فريدة، <span className="font-bold text-blue-600">رحلة ناو</span> هو شريكك للنجاح.
+                  سواء كنت تقدم جولات سياحية أو أنشطة فريدة، <span className="font-bold text-blue-600">rehlanow</span> هو شريكك للنجاح.
                 </p>
               </FloatingElement>
 

@@ -16,7 +16,7 @@ function MainNavbar({ pages, logo = "/logo.png", theme = "#3B82F6", locale, type
           <Link href={'/'} className="flex items-center">
             <div className="flex-shrink-0">
               {logo ? (
-                <img className="h-6 w-auto" src={logo} alt="شعار الموقع" />
+                <img className="h-6 w-auto" src={logo} alt="rehlanow" />
               ) : (
                 <div className="text-xl font-bold" style={{ color: theme }}>شعاري</div>
               )}

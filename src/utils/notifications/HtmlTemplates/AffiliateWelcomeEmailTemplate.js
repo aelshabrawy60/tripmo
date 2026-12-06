@@ -7,7 +7,7 @@ export function getAffiliateWelcomeHtmlTemplate(affiliateData){
     <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>أهلاً بك في برنامج شركاء رحلة ناو</title>
+    <title>أهلاً بك في برنامج شركاء rehlanow</title>
     <style>
         /* قواعد بسيطة ومضمنة مناسبة للإيميلات */
         body {
@@ -87,7 +87,7 @@ export function getAffiliateWelcomeHtmlTemplate(affiliateData){
             <table class="container" role="presentation" cellpadding="0" cellspacing="0">
             <tr>
                 <td class="header">
-                <h1>🎉 أهلاً بك في برنامج شركاء <span style="font-weight:700">رحلة ناو</span>!</h1>
+                <h1>🎉 أهلاً بك في برنامج شركاء <span style="font-weight:700">rehlanow</span>!</h1>
                 </td>
             </tr>
 
@@ -95,7 +95,7 @@ export function getAffiliateWelcomeHtmlTemplate(affiliateData){
                 <td class="content">
                 <p class="greeting">مرحباً <strong>${affiliateData.name}</strong>،</p>
 
-                <p>يسعدنا انضمامك إلى <strong>برنامج شركاء رحلة ناو</strong> 🚀<br>
+                <p>يسعدنا انضمامك إلى <strong>برنامج شركاء rehlanow</strong> 🚀<br>
                 لقد تم إنشاء حسابك بنجاح ويمكنك الآن البدء في كسب العمولات من كل عملية حجز تتم عن طريقك.</p>
 
                 <div class="details" aria-label="بيانات الحساب">
@@ -118,7 +118,7 @@ export function getAffiliateWelcomeHtmlTemplate(affiliateData){
 
                 <p>إن كان لديك أي استفسار أو تحتاج مساعدة، يمكنك الرد على هذا البريد وسنكون سعداء بمساعدتك.</p>
 
-                <p style="margin-top:18px;">مع أطيب التحيات،<br><strong>فريق رحلة ناو</strong></p>
+                <p style="margin-top:18px;">مع أطيب التحيات،<br><strong>فريق rehlanow</strong></p>
                 </td>
             </tr>
             </table>

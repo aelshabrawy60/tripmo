@@ -12,7 +12,7 @@ export default function TermsAndConditions({ params }) {
               {isArabic ? "الشروط والأحكام" : "Terms and Conditions"}
             </h1>
             <p className="text-gray-600">
-              {isArabic ? 'لمستخدمي موقع "رحلة ناو"' : 'For users of "Rehla Now"'}
+              {isArabic ? 'لمستخدمي موقع "rehlanow"' : 'For users of "rehlanow"'}
             </p>
           </div>
         </div>
@@ -24,8 +24,8 @@ export default function TermsAndConditions({ params }) {
           <div className="max-w-4xl mx-auto">
             <p className="text-gray-700 leading-relaxed">
               {isArabic
-                ? 'مرحبًا بك في "رحلة ناو" (Rehla Now). باستخدامك للموقع، فإنك توافق على هذه الشروط والأحكام، لذا يرجى قراءتها بعناية.'
-                : 'Welcome to "Rehla Now". By using this website, you agree to these terms and conditions, so please read them carefully.'}
+                ? 'مرحبًا بك في "rehlanow". باستخدامك للموقع، فإنك توافق على هذه الشروط والأحكام، لذا يرجى قراءتها بعناية.'
+                : 'Welcome to "rehlanow". By using this website, you agree to these terms and conditions, so please read them carefully.'}
             </p>
           </div>
         </div>
@@ -45,7 +45,7 @@ export default function TermsAndConditions({ params }) {
                   {isArabic ? "الموقع:" : "Website:"}
                 </span>
                 <span className="text-gray-700 ml-2">
-                  {isArabic ? 'منصة "رحلة ناو" الإلكترونية.' : 'The "Rehla Now" online platform.'}
+                  {isArabic ? 'منصة "rehlanow" الإلكترونية.' : 'The "rehlanow" online platform.'}
                 </span>
               </div>
               <div>
@@ -75,8 +75,8 @@ export default function TermsAndConditions({ params }) {
             <div className="space-y-4">
               <p className="text-gray-700 leading-relaxed">
                 {isArabic
-                  ? '"رحلة ناو" تعمل كوسيط إلكتروني بين المستخدمين ومقدمي خدمات الرحلات، ولا تملك أو تدير أي من الرحلات المعروضة على الموقع.'
-                  : '"Rehla Now" acts as a digital intermediary between users and trip providers, and does not own or operate any of the listed trips.'}
+                  ? '"rehlanow" تعمل كوسيط إلكتروني بين المستخدمين ومقدمي خدمات الرحلات، ولا تملك أو تدير أي من الرحلات المعروضة على الموقع.'
+                  : '"rehlanow" acts as a digital intermediary between users and trip providers, and does not own or operate any of the listed trips.'}
               </p>
               <p className="text-gray-700 leading-relaxed">
                 {isArabic
@@ -157,8 +157,8 @@ export default function TermsAndConditions({ params }) {
             </h2>
             <p className="text-gray-700 leading-relaxed">
               {isArabic
-                ? 'لا تتحمل "رحلة ناو" أي مسؤولية مباشرة عن جودة أو تنفيذ الرحلة.'
-                : '"Rehla Now" is not directly responsible for the quality or execution of any trip.'}
+                ? 'لا تتحمل "rehlanow" أي مسؤولية مباشرة عن جودة أو تنفيذ الرحلة.'
+                : '"rehlanow" is not directly responsible for the quality or execution of any trip.'}
             </p>
             <p className="text-gray-700 leading-relaxed">
               {isArabic
@@ -174,8 +174,8 @@ export default function TermsAndConditions({ params }) {
             </h2>
             <p className="text-gray-700 leading-relaxed">
               {isArabic
-                ? 'تحتفظ "رحلة ناو" بحق تعديل هذه الشروط دون إشعار مسبق.'
-                : '"Rehla Now" reserves the right to modify these terms at any time without prior notice.'}
+                ? 'تحتفظ "rehlanow" بحق تعديل هذه الشروط دون إشعار مسبق.'
+                : '"rehlanow" reserves the right to modify these terms at any time without prior notice.'}
             </p>
             <p className="text-gray-700 leading-relaxed">
               {isArabic

@@ -9,7 +9,7 @@ export default function ServiceProviderTerms() {
               الشروط والأحكام الخاصة بمقدمي الخدمة
             </h1>
             <p className="text-gray-600">
-              في "رحلة ناو"
+              في "rehlanow"
             </p>
           </div>
         </div>
@@ -20,7 +20,7 @@ export default function ServiceProviderTerms() {
         <div className="container mx-auto px-6 py-6">
           <div className="max-w-4xl mx-auto">
             <p className="text-gray-700 leading-relaxed">
-              مرحبًا بك كمزود خدمة في منصة "رحلة ناو". باستخدامك للمنصة ، فإنك توافق على الشروط التالية، والتي تنظم العلاقة بينك وبين المنصة:
+              مرحبًا بك كمزود خدمة في منصة "rehlanow". باستخدامك للمنصة ، فإنك توافق على الشروط التالية، والتي تنظم العلاقة بينك وبين المنصة:
             </p>
           </div>
         </div>
@@ -38,7 +38,7 @@ export default function ServiceProviderTerms() {
             <div className="space-y-4">
               <div>
                 <span className="font-medium text-gray-900">المنصة:</span>
-                <span className="text-gray-700 mr-2">موقع "رحلة ناو" الإلكتروني.</span>
+                <span className="text-gray-700 mr-2">موقع "rehlanow" الإلكتروني.</span>
               </div>
               <div>
                 <span className="font-medium text-gray-900">مقدم الخدمة:</span>
@@ -69,7 +69,7 @@ export default function ServiceProviderTerms() {
                 لا يجوز لمقدم الخدمة مطالبة العميل بأي مبالغ إضافية تزيد عن السعر المعلن للتجربة أو الرحلة بعد إتمام الحجز. يكون مقدم الخدمة مسؤولًا عن جميع التكاليف والمصاريف اللازمة لتنفيذ الخدمة، ولا يجوز تحميل العميل أي زيادات على هذه التكاليف. يجب توضيح أي خيارات إضافية تتطلب دفعًا إضافيًا مسبقًا في تفاصيل الرحلة بشكل واضح.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                يتحمل مقدم الخدمة مسؤولية تحديث توافر الرحلات بشكل دقيق. في حال تم الحجز من خارج منصة "رحلة ناو"، يجب على مقدم الخدمة تسجيل هذا الحجز داخل لوحة التحكم الخاصة به على المنصة لضمان أن عدد المقاعد المتاحة يعكس الوضع الفعلي.
+                يتحمل مقدم الخدمة مسؤولية تحديث توافر الرحلات بشكل دقيق. في حال تم الحجز من خارج منصة "rehlanow"، يجب على مقدم الخدمة تسجيل هذا الحجز داخل لوحة التحكم الخاصة به على المنصة لضمان أن عدد المقاعد المتاحة يعكس الوضع الفعلي.
               </p>
 
               <p className="text-gray-700 leading-relaxed">
@@ -85,7 +85,7 @@ export default function ServiceProviderTerms() {
             </h2>
             <div className="space-y-4">
               <p className="text-gray-700 leading-relaxed">
-                العمولة المستحقة لصالح منصة "رحلة ناو" تختلف حسب قيمة الحجز كالتالي:
+                العمولة المستحقة لصالح منصة "rehlanow" تختلف حسب قيمة الحجز كالتالي:
               </p>
               <ul className="list-disc list-inside text-gray-700 leading-relaxed mr-4 space-y-2">
                 <li>
@@ -168,7 +168,7 @@ export default function ServiceProviderTerms() {
         <div className="container mx-auto px-6 py-6">
           <div className="max-w-4xl mx-auto">
             <p className="text-sm text-gray-500 text-center">
-              © 2025 رحلة ناو - جميع الحقوق محفوظة
+              © 2025 rehlanow - جميع الحقوق محفوظة
             </p>
           </div>
         </div>

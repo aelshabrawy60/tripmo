@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
   return (
     <>
         <SharedContext.Provider value={{ groupId, role }}>
-          {onboardStep == null && <Sidebar title="TRIPMO" groupId={groupId} role={role}/>}
+          {onboardStep == null && <Sidebar title="rehlanow" groupId={groupId} role={role}/>}
           {onboardStep !== null && <ProfileOnboarding profileId={groupId}/>}
           {
           onboardStep == null &&

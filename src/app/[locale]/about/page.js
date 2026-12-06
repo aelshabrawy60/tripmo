@@ -15,7 +15,7 @@ function page({ params }) {
             <>
               <div className="mb-16">
                 <p className="text-xl text-gray-800 leading-relaxed mb-8">
-                  At Rehla Now, we believe that trip planning shouldn’t be complicated or boring. <br />
+                  At rehlanow, we believe that trip planning shouldn’t be complicated or boring. <br />
                   Whether you're embarking on a spontaneous adventure or planning a memorable weekend getaway, we provide everything you need in one place.
                 </p>
               </div>
@@ -25,13 +25,13 @@ function page({ params }) {
                   Book your trip now... don't wait for tomorrow!
                 </h2>
                 <p className="text-lg text-gray-700 leading-relaxed">
-                  With Rehla Now, you can easily browse dozens of unique trips anytime, choose from top-rated experiences based on user reviews, and book instantly—no need for phone calls or waiting.
+                  With rehlanow, you can easily browse dozens of unique trips anytime, choose from top-rated experiences based on user reviews, and book instantly—no need for phone calls or waiting.
                 </p>
               </div>
 
               <div className="mb-16">
                 <h2 className="text-2xl font-semibold text-gray-900 mb-8">
-                  Why choose Rehla Now?
+                  Why choose rehlanow?
                 </h2>
 
                 <div className="space-y-6">
@@ -69,7 +69,7 @@ function page({ params }) {
             <>
               <div className="mb-16">
                 <p className="text-xl text-gray-800 leading-relaxed text-right mb-8">
-                  في رحلة ناو، نؤمن أن التخطيط للرحلات لا يجب أن يكون معقدًا أو مملًا.<br /> سواء قررت الانطلاق في مغامرة مفاجئة أو كنت تبحث عن تجربة مميزة لقضاء عطلة نهاية الأسبوع، نحن نوفر لك كل ما تحتاجه في مكان واحد.
+                  في rehlanow، نؤمن أن التخطيط للرحلات لا يجب أن يكون معقدًا أو مملًا.<br /> سواء قررت الانطلاق في مغامرة مفاجئة أو كنت تبحث عن تجربة مميزة لقضاء عطلة نهاية الأسبوع، نحن نوفر لك كل ما تحتاجه في مكان واحد.
                 </p>
               </div>
 
@@ -78,13 +78,13 @@ function page({ params }) {
                   احجز رحلتك الآن... لا تنتظر الغد!
                 </h2>
                 <p className="text-lg text-gray-700 leading-relaxed text-right">
-                  مع رحلة ناو، يمكنك بسهولة تصفّح عشرات الرحلات المتنوعة في أي وقت يناسبك، والاختيار من بين أفضل التجارب المصنّفة حسب تقييمات المستخدمين. لا حاجة للاتصال أو الانتظار – احجز رحلتك الآن بضغطة زر، وانطلق.
+                  مع rehlanow، يمكنك بسهولة تصفّح عشرات الرحلات المتنوعة في أي وقت يناسبك، والاختيار من بين أفضل التجارب المصنّفة حسب تقييمات المستخدمين. لا حاجة للاتصال أو الانتظار – احجز رحلتك الآن بضغطة زر، وانطلق.
                 </p>
               </div>
 
               <div className="mb-16">
                 <h2 className="text-2xl font-semibold text-gray-900 text-right mb-8">
-                  لماذا تختار رحلة ناو؟
+                  لماذا تختار rehlanow؟
                 </h2>
 
                 <div className="space-y-6 text-right">

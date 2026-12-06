@@ -24,7 +24,7 @@ export const metadata = {
       }
     ],
     locale: 'en_US',
-    siteName: 'Rehla Now', // Update with your site name
+    siteName: 'rehlanow', // Update with your site name
   },
   
   // Additional SEO tags

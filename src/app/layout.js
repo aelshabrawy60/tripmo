@@ -11,8 +11,8 @@ const tajawal = Tajawal({
 });
 
 export const metadata = {
-  title: "رحلة ناو | احجز رحلتك القادمة",
-  description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع Rehla Now.",
+  title: "rehlanow | احجز رحلتك القادمة",
+  description: "اكتشف أفضل الرحلات في مصر، احجز رحلتك بسهولة، وانطلق في مغامرة لا تُنسى مع rehlanow.",
 };
 
 export default function RootLayout({ children }) {

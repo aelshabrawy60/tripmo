@@ -11,7 +11,7 @@ export default function PrivacyPolicy({ params }) {
               {locale === 'en' ? 'Privacy Policy' : 'سياسة الخصوصية'}
             </h1>
             <p className="text-gray-600">
-              {locale === 'en' ? 'For Rehla Now users' : 'لمستخدمي موقع "رحلة ناو"'}
+              {locale === 'en' ? 'For rehlanow users' : 'لمستخدمي موقع "rehlanow"'}
             </p>
           </div>
         </div>
@@ -23,8 +23,8 @@ export default function PrivacyPolicy({ params }) {
           <div className="max-w-4xl mx-auto">
             <p className="text-gray-700 leading-relaxed">
               {locale === 'en'
-                ? 'At Rehla Now, we value your privacy and are committed to protecting your data. This policy explains how we collect, use, and share your personal information.'
-                : 'نحن في "رحلة ناو" نولي أهمية كبيرة لخصوصيتك، ونعمل على حماية بياناتك بكل الوسائل الممكنة. توضح هذه السياسة كيفية جمع بياناتك الشخصية واستخدامها ومشاركتها.'}
+                ? 'At rehlanow, we value your privacy and are committed to protecting your data. This policy explains how we collect, use, and share your personal information.'
+                : 'نحن في "rehlanow" نولي أهمية كبيرة لخصوصيتك، ونعمل على حماية بياناتك بكل الوسائل الممكنة. توضح هذه السياسة كيفية جمع بياناتك الشخصية واستخدامها ومشاركتها.'}
             </p>
           </div>
         </div>

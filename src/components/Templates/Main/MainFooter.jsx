@@ -39,7 +39,7 @@ export default function MainFooter({ logo, pages, socialMedia, contactInfo, them
               {logo ? (
                 <img
                   src={logo}
-                  alt="شعار الشركة"
+                  alt="rehlanow"
                   className="h-10 w-auto"
                 />
               ) : (

@@ -24,7 +24,7 @@ export const metadata = {
       }
     ],
     locale: 'en_US',
-    siteName: 'Rehla Now',
+    siteName: 'rehlanow',
   },
   alternates: {
     canonical: 'https://www.rehlanow.com/en/blog/cairo-travel-tips', // Update this URL to your actual path

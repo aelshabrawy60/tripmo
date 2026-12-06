@@ -132,11 +132,11 @@ export default class NotificationService{
     async sendAffiliateWelcome(channelName, affiliateData) {
 
         const payload = {
-            senderName: "Rehla Now",
+            senderName: "rehlanow",
             senderEmail: "info@rehlanow.com",
             recipientEmail: affiliateData.email,
             recipientName: affiliateData.name,
-            subject: "أهلاً بك في برنامج شركاء رحلة ناو",
+            subject: "أهلاً بك في برنامج شركاء rehlanow",
             htmlContent: getAffiliateWelcomeHtmlTemplate(affiliateData),
         }
 

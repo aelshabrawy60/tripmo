@@ -10,13 +10,13 @@ import EgyptToursFAQ from './components/FAQ'
 // SEO Metadata
 export const metadata = {
   title: 'Book Egypt Tours: See the Pyramids & Cruise the Nile',
-  description: 'Egypt tours made easy with Rehla Now. Enjoy luxury hotels, Nile cruises, and private guides in our all-inclusive packages. Book your Egypt tour today.',
+  description: 'Egypt tours made easy with rehlanow. Enjoy luxury hotels, Nile cruises, and private guides in our all-inclusive packages. Book your Egypt tour today.',
   keywords: 'Egypt tours, Egypt travel guide, Nile cruise, Cairo tours, Luxor tours, Aswan tours, Pyramids of Giza, best Egypt tours, Egypt vacation packages, Egypt travel tips',
   
   // Open Graph tags for social media
   openGraph: {
     title: 'Book Egypt Tours: See the Pyramids & Cruise the Nile',
-    description: 'Discover the magic of Egypt, hassle-free. Rela Now has all-inclusive tours cover everything from luxury hotels and Nile cruises to private guides. Explore our packages and book today.',
+    description: 'Discover the magic of Egypt, hassle-free. rehlanow has all-inclusive tours cover everything from luxury hotels and Nile cruises to private guides. Explore our packages and book today.',
     url: 'https://www.rehlanow.com/en/egypt-tours', // Update with your actual URL
     images: [
       {
@@ -27,7 +27,7 @@ export const metadata = {
       }
     ],
     locale: 'en_US',
-    siteName: 'Rehla Now', // Update with your site name
+    siteName: 'rehlanow', // Update with your site name
   },
   
   // Additional SEO tags

@@ -22,7 +22,7 @@ export const metadata = {
       }
     ],
     locale: 'en_US',
-    siteName: 'Rehla Now',
+    siteName: 'rehlanow',
   },
 
   alternates: {

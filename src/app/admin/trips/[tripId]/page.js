@@ -36,7 +36,7 @@ export async function generateMetadata({ params }) {
         ],
         type: 'article',
         url: `${process.env.NEXT_PUBLIC_SITE_URL}/trips/${params.slug}`,
-        siteName: 'رحلة ناو',
+        siteName: 'rehlanow',
       },
       alternates: {
         canonical: `${process.env.NEXT_PUBLIC_SITE_URL}/trips/${params.slug}`,
@@ -76,7 +76,7 @@ function generateStructuredData(tripData) {
     } : undefined,
     "provider": {
       "@type": "Organization",
-      "name": "رحلة ناو",
+      "name": "rehlanow",
       "url": process.env.NEXT_PUBLIC_SITE_URL
     }
   };

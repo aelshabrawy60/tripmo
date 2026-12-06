@@ -196,7 +196,7 @@ const TravelProviderLanding = () => {
           <FloatingElement>
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-5xl font-bold mb-6 text-gray-900">
-                لماذا يثق مزودو الرحلات في <span className="text-blue-600">رحلة ناو</span>؟
+                لماذا يثق مزودو الرحلات في <span className="text-blue-600">rehlanow</span>؟
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 اكتشف المزايا التي تجعل منصتنا الخيار الأول لمزودي الرحلات في مصر
