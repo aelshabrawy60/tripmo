@@ -1,16 +1,11 @@
+import { getAllTripsSlugs } from "@/app/api/dashboard/trips/helpers";
+
+export const dynamic = 'force-dynamic';
+
 async function fetchTrips() {
   try {
-    const res = await fetch(`${process.env.NEXT_PUBLIC_SITE_URL}/api/client/trips?admin_key=AbdoElshaqi`, {
-      next: {
-        revalidate: 3600 // Cache for 6 hours
-      }
-    });
-
-    if (!res.ok) {
-      throw new Error(`Failed to fetch trips: ${res.status}`);
-    }
-
-    return res.json();
+    const trips = await getAllTripsSlugs();
+    return Array.isArray(trips) ? trips : [];
   } catch (error) {
     console.error('Error fetching trips for sitemap:', error);
     return [];
@@ -90,7 +85,7 @@ export async function GET() {
   return new Response(sitemap, {
     headers: {
       'Content-Type': 'application/xml',
-      'Cache-Control': 'public, max-age=21600' // 6 hours
+      'Cache-Control': 'public, max-age=21600, s-maxage=21600' // 6 hours
     }
   });
 }

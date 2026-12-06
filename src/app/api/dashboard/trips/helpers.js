@@ -185,8 +185,8 @@ export async function getAllTripsSlugs() {
   const {data, error} = await supabaseAdmin.from("trips")
     .select("slug")
 
-  if(error){
-    throw new error(error)
+  if (error) {
+    throw new Error(error.message || 'Error fetching trip slugs');
   }
 
   return data
