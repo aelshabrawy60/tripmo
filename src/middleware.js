@@ -4,11 +4,25 @@ import { NextResponse } from 'next/server'
 const supportedLocales = ['en', 'ar'] // Add your supported languages
 const defaultLocale = 'en'
 
+function extractSubdomain(host) {
+  const hostname = host.split(':')[0].toLowerCase()
+  const domainParts = hostname.split('.')
+
+  if (hostname.endsWith('.vercel.app')) {
+    return domainParts.length > 3 ? domainParts[0] : null
+  }
+
+  if (domainParts.length === 2 && domainParts[1] === 'localhost') {
+    return domainParts[0]
+  }
+
+  return domainParts.length > 2 ? domainParts[0] : null
+}
+
 export function middleware(request) {
   const host = request.headers.get('host') || ''
   const url = request.nextUrl.clone()
-  const domainParts = host.split('.')
-  const subdomain = domainParts.length > 2 ? domainParts[0] : null
+  const subdomain = extractSubdomain(host)
 
   console.log(`[MIDDLEWARE] Host: ${host}, Subdomain: ${subdomain}, Path: ${url.pathname}`)
 
